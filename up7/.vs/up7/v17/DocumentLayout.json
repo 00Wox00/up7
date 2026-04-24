@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sasha\\source\\repos\\up7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|c:\\users\\sasha\\source\\repos\\up7\\up7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|solutionrelative:up7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|c:\\users\\sasha\\source\\repos\\up7\\up7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|solutionrelative:up7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|c:\\users\\sasha\\source\\repos\\up7\\up7\\formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|solutionrelative:up7\\formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|c:\\users\\sasha\\source\\repos\\up7\\up7\\recordentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|solutionrelative:up7\\recordentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|c:\\users\\sasha\\source\\repos\\up7\\up7\\formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EA3C4EEA-F09B-456F-A9C8-77E4D5060011}|up7\\up7.csproj|solutionrelative:up7\\formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RecordEntry.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\RecordEntry.cs",
+              "RelativeDocumentMoniker": "up7\\RecordEntry.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\RecordEntry.cs",
+              "RelativeToolTip": "up7\\RecordEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T09:13:56.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormStart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\FormStart.cs",
+              "RelativeDocumentMoniker": "up7\\FormStart.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\FormStart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "up7\\FormStart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T07:59:53.122Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormStart.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\FormStart.cs",
+              "RelativeDocumentMoniker": "up7\\FormStart.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\FormStart.cs",
+              "RelativeToolTip": "up7\\FormStart.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:00:06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\Form1.cs",
+              "RelativeDocumentMoniker": "up7\\Form1.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "up7\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T07:32:44.624Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\Form1.cs",
+              "RelativeDocumentMoniker": "up7\\Form1.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\up7\\up7\\Form1.cs",
+              "RelativeToolTip": "up7\\Form1.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAA9wEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T07:33:07.003Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
